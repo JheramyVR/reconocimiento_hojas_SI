@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.idea/
+modelos_entrenados/*.h5
+modelos_entrenados/*.json
+modelos_entrenados/*.png
+modelos_entrenados/
+*.h5
+modelos_entrenados/
